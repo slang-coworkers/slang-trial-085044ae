@@ -9485,6 +9485,7 @@ bool IRInst::mightHaveSideEffects(
     case kIROp_FloatCast:
     case kIROp_CastPtrToInt:
     case kIROp_CastIntToPtr:
+    case kIROp_CastToVoid: // Only discards a value; the operand's effects are its own.
     case kIROp_PtrCast:
     case kIROp_CastEnumToInt:
     case kIROp_CastIntToEnum:
